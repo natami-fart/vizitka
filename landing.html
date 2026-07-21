@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Диагностика с Натальей Fart — 90 минут, которые меняют опору</title>
+<style>
+  :root{
+    --bg-1:#0a1430;
+    --bg-2:#0f1d44;
+    --gold:#d8b48a;
+    --gold-light:#f2d9b8;
+    --text-soft:#aab3cc;
+    --text-dim:#7d87a3;
+    --card-border:rgba(255,255,255,0.08);
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    font-family:'Georgia','Times New Roman', serif;
+    background:
+      radial-gradient(circle at 20% 0%, rgba(80,110,200,0.25), transparent 45%),
+      radial-gradient(circle at 85% 90%, rgba(120,90,200,0.18), transparent 50%),
+      linear-gradient(160deg, var(--bg-1) 0%, var(--bg-2) 55%, #050a1c 100%);
+    color:#fff;
+    min-height:100vh;
+    padding:32px 16px 64px;
+    overflow-x:hidden;
+    line-height:1.55;
+  }
+
+  .wrap{
+    width:100%;
+    max-width:760px;
+    margin:0 auto;
+  }
+
+  section{
+    background:rgba(10,18,42,0.55);
+    border:1px solid var(--card-border);
+    border-radius:28px;
+    padding:44px 36px;
+    backdrop-filter:blur(12px);
+    box-shadow:0 30px 80px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.04);
+    margin-bottom:22px;
+    animation:fadeIn 0.9s ease both;
+  }
+
+  @keyframes fadeIn{
+    from{opacity:0; transform:translateY(24px);}
+    to{opacity:1; transform:translateY(0);}
+  }
+
+  .badge{
+    display:inline-block;
+    font-family:'Helvetica Neue', Arial, sans-serif;
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--text-soft);
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.1);
+    padding:7px 16px;
+    border-radius:999px;
+    margin-bottom:26px;
+  }
+
+  h1{
+    font-size:clamp(30px, 6vw, 46px);
+    line-height:1.15;
+    font-weight:400;
+    margin-bottom:20px;
+  }
+
+  h1 .accent{
+    background:linear-gradient(120deg, var(--gold-light), var(--gold));
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+  }
+
+  .lead{
+    font-size:clamp(17px, 2.5vw, 20px);
+    color:var(--text-soft);
+    max-width:600px;
+  }
+
+  h2{
+    font-size:clamp(22px, 4vw, 28px);
+    font-weight:400;
+    margin-bottom:24px;
+    color:var(--gold-light);
+  }
+
+  ul{list-style:none;}
+
+  li{
+    position:relative;
+    padding-left:30px;
+    margin-bottom:16px;
+    color:var(--text-soft);
+    font-size:17px;
+  }
+
+  li::before{
+    content:"";
+    position:absolute;
+    left:6px;
+    top:11px;
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:var(--gold);
+    box-shadow:0 0 10px rgba(216,180,138,0.6);
+  }
+
+  .reasons{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));
+    gap:18px;
+  }
+
+  .reason{
+    background:rgba(255,255,255,0.03);
+    border:1px solid var(--card-border);
+    border-radius:18px;
+    padding:24px 22px;
+  }
+
+  .reason .num{
+    font-family:'Helvetica Neue', Arial, sans-serif;
+    font-size:13px;
+    letter-spacing:1px;
+    color:var(--gold);
+    margin-bottom:10px;
+  }
+
+  .reason p{color:var(--text-soft); font-size:15.5px;}
+
+  .cta{text-align:center;}
+
+  .cta h2{margin-bottom:14px;}
+
+  .cta p{color:var(--text-soft); margin-bottom:28px;}
+
+  .btn{
+    display:inline-block;
+    font-family:'Helvetica Neue', Arial, sans-serif;
+    font-size:16px;
+    letter-spacing:0.5px;
+    text-decoration:none;
+    color:#0a1430;
+    background:linear-gradient(120deg, var(--gold-light), var(--gold));
+    padding:16px 40px;
+    border-radius:999px;
+    font-weight:600;
+    box-shadow:0 12px 30px rgba(216,180,138,0.3);
+    transition:transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 18px 40px rgba(216,180,138,0.45);
+  }
+
+  .note{
+    font-family:'Helvetica Neue', Arial, sans-serif;
+    font-size:13px;
+    color:var(--text-dim);
+    margin-top:22px;
+  }
+
+  footer{
+    text-align:center;
+    color:var(--text-dim);
+    font-family:'Helvetica Neue', Arial, sans-serif;
+    font-size:13px;
+    letter-spacing:1px;
+    margin-top:14px;
+  }
+
+  @media (max-width:520px){
+    section{padding:34px 24px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- Экран 1: Заголовок + суть -->
+    <section>
+      <span class="badge">Диагностика · 90 минут</span>
+      <h1>Понять, почему вы снова и снова <span class="accent">выбираете не тех</span></h1>
+      <p class="lead">Глубокая диагностика с нейрокоучем и регрессологом Натальей Fart. За 90 минут находим, где потеряна опора, какие страхи и ложные убеждения ведут вас по кругу — и куда двигаться дальше.</p>
+    </section>
+
+    <!-- Экран 2: Для кого -->
+    <section>
+      <h2>Для кого эта диагностика</h2>
+      <ul>
+        <li>Для женщин, которые устали строить отношения, где нет надёжного плеча рядом.</li>
+        <li>Для тех, кто чувствует «выбираю не тех» — и хочет наконец понять причину, а не бороться со следствиями.</li>
+        <li>Для тех, кто хочет вернуть внутреннюю опору и перестать держаться на силе воли.</li>
+      </ul>
+    </section>
+
+    <!-- Экран 3: Что вы получите -->
+    <section>
+      <h2>Что вы получите за 90 минут</h2>
+      <ul>
+        <li>Точку А — честную картину, где вы сейчас и что держит на месте.</li>
+        <li>Точку Б — куда вы хотите прийти, сформулированную ясно.</li>
+        <li>Карту блоков: страхи, ложные убеждения и сценарии, которые повторяются.</li>
+        <li>Понимание глубины запроса — сколько работы потребуется, чтобы это изменить.</li>
+      </ul>
+    </section>
+
+    <!-- Экран 4: 3 причины -->
+    <section>
+      <h2>Почему стоит начать с диагностики</h2>
+      <div class="reasons">
+        <div class="reason">
+          <div class="num">01</div>
+          <p>Не гадаете «в чём дело» — за один разговор видите настоящую причину, а не симптом.</p>
+        </div>
+        <div class="reason">
+          <div class="num">02</div>
+          <p>Работа в основе — нейробиология подсознания и регрессия, а не советы «просто полюби себя».</p>
+        </div>
+        <div class="reason">
+          <div class="num">03</div>
+          <p>Дальше — только по делу: пакет сессий подбирается под вашу глубину, без лишнего.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Экран 5: CTA -->
+    <section class="cta">
+      <h2>Записаться на диагностику</h2>
+      <p>Напишите в Telegram — согласуем удобное время и обсудим детали.</p>
+      <a class="btn" href="https://t.me/+T225z_r3ii5kYTc8" target="_blank" rel="noopener">Написать в Telegram</a>
+      <p class="note">Диагностика — 90 минут. По её итогу подбирается пакет сессий (4 / 8 / 15) под ваш запрос.</p>
+    </section>
+
+    <footer>НАТАЛЬЯ FART · НЕЙРОКОУЧ · РЕГРЕССОЛОГ</footer>
+
+  </div>
+</body>
+</html>
